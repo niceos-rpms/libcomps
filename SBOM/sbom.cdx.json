@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rpm-software-management/libcomps"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "libcomps",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libcomps"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.1.23-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e25f23afdf642354f2033383980711f37d8d7d66e301f0c4860a0b1323f46144"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "02817fbede040d42b8489e7e016cefdd3c8cd745129ab9723bc849669f19564f"
+        }
+      ],
+      "purl": "pkg:rpm/libcomps@0.1.23-1",
+      "type": "library",
+      "version": "0.1.23-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0f41c042ff672ce5b30769c0bf2066c8ecc3db4b14bd26a8e5ed80a4fb0963ef"
+        }
+      ],
+      "name": "libcomps-0.1.23.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/rpm-software-management/libcomps/archive/0.1.23/libcomps-0.1.23.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libcomps-0.1.23.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rpm-software-management/libcomps"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "libcomps",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libcomps"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.1.23-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e25f23afdf642354f2033383980711f37d8d7d66e301f0c4860a0b1323f46144"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "02817fbede040d42b8489e7e016cefdd3c8cd745129ab9723bc849669f19564f"
+        }
+      ],
+      "purl": "pkg:rpm/libcomps@0.1.23-1",
+      "type": "library",
+      "version": "0.1.23-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

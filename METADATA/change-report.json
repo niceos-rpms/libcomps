@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libcomps",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.1.23-1",
+        "old": "0.1.23-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libcomps",
+        "old": "libcomps"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.1.23",
+        "old": "0.1.23"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libcomps-0.1.23.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "e25f23afdf642354f2033383980711f37d8d7d66e301f0c4860a0b1323f46144",
+      "exists_in_core": true,
+      "new_sha256": "e25f23afdf642354f2033383980711f37d8d7d66e301f0c4860a0b1323f46144",
+      "old_lock_sha256": "e25f23afdf642354f2033383980711f37d8d7d66e301f0c4860a0b1323f46144"
+    },
+    "spec_file": "libcomps.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libcomps",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,118 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:rpm-software-management:libcomps:*:*:*:*:*:*:*:*",
+      "reason": "github rpm-software-management/libcomps"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libcomps:libcomps:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "check-devel",
+      "cmake",
+      "doxygen",
+      "expat-devel",
+      "gcc",
+      "libxml2-devel",
+      "make",
+      "python3-devel",
+      "python3-setuptools",
+      "python3-sphinx",
+      "zlib-devel"
+    ],
+    "Obsoletes": [
+      "platform-python-libcomps < 0.1.23-1"
+    ],
+    "Requires": [
+      "libcomps = 0.1.23-1",
+      "libcomps(x86-64) = 0.1.23-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libcomps@0.1.23-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "02817fbede040d42b8489e7e016cefdd3c8cd745129ab9723bc849669f19564f",
+  "metadata_format": 2,
+  "package_dir": "libcomps",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libcomps.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libcomps-0.1.23.tar.gz",
+        "gost12": "0f47a43a3088868f8ec96f3f403f87be989d7e08bcdb734defefcd3372459411",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libcomps-0.1.23.tar.gz",
+        "remote_url": "https://github.com/rpm-software-management/libcomps/archive/0.1.23/libcomps-0.1.23.tar.gz",
+        "sha256": "0f41c042ff672ce5b30769c0bf2066c8ecc3db4b14bd26a8e5ed80a4fb0963ef",
+        "size": 3710697,
+        "token": "https://github.com/rpm-software-management/libcomps/archive/0.1.23/libcomps-0.1.23.tar.gz",
+        "wanted": "libcomps-0.1.23.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.1.23-1",
+    "gost12": "503375d7a81482e335d2440f2693dd7e599d023c7cc18b7417e8b65773c4a576",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "libcomps",
+    "preprocessed_sha256": "da73db7fac95f407a04662f6de7c0efd3fb849a1bab9af30a5ecc0e67aa8ebe1",
+    "release": "1",
+    "sha256": "e25f23afdf642354f2033383980711f37d8d7d66e301f0c4860a0b1323f46144",
+    "summary": "libcomps - a library for working with comps XML files",
+    "url": "https://github.com/rpm-software-management/libcomps",
+    "version": "0.1.23"
+  },
+  "upstream_hints": {
+    "github": [
+      "rpm-software-management/libcomps"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

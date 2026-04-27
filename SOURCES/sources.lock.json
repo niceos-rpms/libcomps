@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libcomps-0.1.23.tar.gz",
+      "gost12": "0f47a43a3088868f8ec96f3f403f87be989d7e08bcdb734defefcd3372459411",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libcomps-0.1.23.tar.gz",
+      "remote_url": "https://github.com/rpm-software-management/libcomps/archive/0.1.23/libcomps-0.1.23.tar.gz",
+      "sha256": "0f41c042ff672ce5b30769c0bf2066c8ecc3db4b14bd26a8e5ed80a4fb0963ef",
+      "size": 3710697,
+      "token": "https://github.com/rpm-software-management/libcomps/archive/0.1.23/libcomps-0.1.23.tar.gz",
+      "wanted": "libcomps-0.1.23.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libcomps",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.1.23-1",
+    "name": "libcomps",
+    "release": "1",
+    "version": "0.1.23"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libcomps.spec",
+    "gost12": "503375d7a81482e335d2440f2693dd7e599d023c7cc18b7417e8b65773c4a576",
+    "preprocessed_sha256": "da73db7fac95f407a04662f6de7c0efd3fb849a1bab9af30a5ecc0e67aa8ebe1",
+    "sha256": "e25f23afdf642354f2033383980711f37d8d7d66e301f0c4860a0b1323f46144"
+  }
+}
