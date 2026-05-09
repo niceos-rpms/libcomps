@@ -1,7 +1,7 @@
 # %define __cmake_in_source_build 1
 
 Name:           libcomps
-Version:        0.1.23
+Version:        0.1.24
 Release:        1%{?dist}
 Summary:        libcomps - a library for working with comps XML files
 Summary(ru):    libcomps — библиотека для работы с comps XML файлами
@@ -172,5 +172,14 @@ popd
 %{python3_sitearch}/%{name}-%{version}-py%{python3_version}.egg-info
 
 %changelog
+* Sat May 09 2026 NiceOS Team <support@niceos.ru> - 0.1.24-1
+- EN: - Update libcomps from 0.1.23 to 0.1.24.
+- Upstream release appears maintenance-oriented: memory-leak fix, Python binding cleanup, CMake 3.27 compatibility, test maintenance, and a data-correctness fix for COMPS_ElemInfo attributes.
+- No explicit upstream ABI/API break was identified, but manual review is recommended because release notes are minimal and one fix changes a runtime data invariant.
+- RU: - Обновить libcomps с версии 0.1.23 до 0.1.24.
+- Upstream-релиз выглядит как maintenance-обновление: исправление утечки памяти, cleanup в Python bindings, совместимость с CMake 3.27, обновление тестов и исправление инварианта данных для COMPS_ElemInfo attributes.
+- Явных ABI/API-breaking изменений не выявлено, но рекомендуется manual review, так как release notes минимальны и один из фиксов меняет runtime-инвариант данных.
+
+
 * Fri Jan 09 2026 NiceOS Team <niceos@ncsgp.ru> - 0.1.23-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
