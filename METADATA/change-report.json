@@ -1,5 +1,11 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:libcomps-0.1.24.tar.gz",
+    "sources_sha256_written",
+    "sources_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "libcomps",
     "package_fields": {
@@ -10,8 +16,8 @@
       },
       "evr": {
         "changed": false,
-        "new": "0.1.23-1",
-        "old": "0.1.23-1"
+        "new": "0.1.24-1",
+        "old": "0.1.24-1"
       },
       "name": {
         "changed": false,
@@ -24,28 +30,30 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "0.1.23",
+        "changed": true,
+        "new": "0.1.24",
         "old": "0.1.23"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "libcomps-0.1.24.tar.gz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 1,
       "old_total": 1,
-      "removed": [],
-      "unchanged": [
+      "removed": [
         "libcomps-0.1.23.tar.gz"
-      ]
+      ],
+      "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "e25f23afdf642354f2033383980711f37d8d7d66e301f0c4860a0b1323f46144",
+      "changed_vs_lock": true,
+      "dst_sha256": "218ea30b6ab8790d93089c53c2e53407d6bd8a4638c8797f4851589f23c9c278",
       "exists_in_core": true,
-      "new_sha256": "e25f23afdf642354f2033383980711f37d8d7d66e301f0c4860a0b1323f46144",
+      "new_sha256": "218ea30b6ab8790d93089c53c2e53407d6bd8a4638c8797f4851589f23c9c278",
       "old_lock_sha256": "e25f23afdf642354f2033383980711f37d8d7d66e301f0c4860a0b1323f46144"
     },
     "spec_file": "libcomps.spec",
@@ -59,5 +67,5 @@
   },
   "mode": "update",
   "package": "libcomps",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260509T200845Z"
 }

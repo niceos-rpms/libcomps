@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "0.1.23-1"
+          "value": "0.1.24-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "e25f23afdf642354f2033383980711f37d8d7d66e301f0c4860a0b1323f46144"
+          "value": "218ea30b6ab8790d93089c53c2e53407d6bd8a4638c8797f4851589f23c9c278"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "02817fbede040d42b8489e7e016cefdd3c8cd745129ab9723bc849669f19564f"
+          "value": "62dafc66f10d5f29f8bd3fbf344bd2d6883b87635fa2b8de056af1bcf30e2889"
         }
       ],
-      "purl": "pkg:rpm/libcomps@0.1.23-1",
+      "purl": "pkg:rpm/libcomps@0.1.24-1",
       "type": "library",
-      "version": "0.1.23-1"
+      "version": "0.1.24-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0f41c042ff672ce5b30769c0bf2066c8ecc3db4b14bd26a8e5ed80a4fb0963ef"
+          "content": "c24a81dea8e9f7f3c877618d3812a5293df772abc6b90fad1d34fa62326141bc"
         }
       ],
-      "name": "libcomps-0.1.23.tar.gz",
+      "name": "libcomps-0.1.24.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/rpm-software-management/libcomps/archive/0.1.23/libcomps-0.1.23.tar.gz"
+          "value": "https://github.com/rpm-software-management/libcomps/archive/0.1.24/libcomps-0.1.24.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "libcomps-0.1.23.tar.gz"
+          "value": "libcomps-0.1.24.tar.gz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "0.1.23-1"
+          "value": "0.1.24-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "e25f23afdf642354f2033383980711f37d8d7d66e301f0c4860a0b1323f46144"
+          "value": "218ea30b6ab8790d93089c53c2e53407d6bd8a4638c8797f4851589f23c9c278"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "02817fbede040d42b8489e7e016cefdd3c8cd745129ab9723bc849669f19564f"
+          "value": "62dafc66f10d5f29f8bd3fbf344bd2d6883b87635fa2b8de056af1bcf30e2889"
         }
       ],
-      "purl": "pkg:rpm/libcomps@0.1.23-1",
+      "purl": "pkg:rpm/libcomps@0.1.24-1",
       "type": "library",
-      "version": "0.1.23-1"
+      "version": "0.1.24-1"
     },
     "tools": [
       {
