@@ -1,7 +1,5 @@
-# %define __cmake_in_source_build 1
-
 Name:           libcomps
-Version:        0.1.23
+Version:        0.1.24
 Release:        1%{?dist}
 Summary:        libcomps - a library for working with comps XML files
 Summary(ru):    libcomps — библиотека для работы с comps XML файлами
@@ -16,14 +14,13 @@ Distribution:   NiceOS.Core
 BugURL:         https://bugs.niceos.ru/
 VCS:            https://specs.niceos.ru/rmps/%{name}
 
-# Patch01:       https://github.com/rpm-software-management/libcomps/pull/116.patch
-
 BuildRequires:  check-devel
 BuildRequires:  cmake
 BuildRequires:  expat-devel
 BuildRequires:  gcc
 BuildRequires:  libxml2-devel
 BuildRequires:  zlib-devel
+BuildRequires:  python3-xml
 
 %description
 libcomps is a library for handling comps metadata (groups, categories and
@@ -54,7 +51,7 @@ Summary:        Documentation for the libcomps library
 Summary(ru):    Документация для библиотеки libcomps
 BuildArch:      noarch
 BuildRequires:  doxygen
-Requires:       %{name} = %{version}-%{release}
+Requires:       python3-%{name} = %{version}-%{release}
 
 %description -n %{name}-doc
 Documentation for libcomps, including reference materials and guides.
@@ -67,7 +64,8 @@ Summary:        Documentation for the Python libcomps library
 Summary(ru):    Документация для Python-библиотеки libcomps
 BuildArch:      noarch
 BuildRequires:  python3-sphinx
-Requires:       %{name} = %{version}-%{release}
+BuildRequires:  python3-xml
+Requires:       python3-%{name} = %{version}-%{release}
 
 %description -n python-%{name}-doc
 Developer documentation for using libcomps from Python.
@@ -118,20 +116,19 @@ sed -i '/target_link_libraries *(test_comps_run/d' libcomps/tests/CMakeLists.txt
 
 %build
 pushd build-py3
-  export CFLAGS="$CFLAGS -I/usr/include/python3.13"  # или путь, куда установлен Python.h
   %cmake ../libcomps/
-  %make_build
+  %cmake_build
 popd
 
 pushd build-doc
   %cmake ../libcomps/
-  %{__make} %{?_smp_mflags} docs
-  %{__make} %{?_smp_mflags} pydocs
+  %cmake_build --target docs
+  %cmake_build --target pydocs
 popd
 
 %install
 pushd build-py3
-  %make_install
+   %cmake_install
 popd
 if [ -d "%{buildroot}%{python3_sitelib}" ]; then
   find "%{buildroot}%{python3_sitelib}" -type f -name '*.pyc' -delete || :
@@ -140,8 +137,8 @@ fi
 
 %check
 pushd build-py3
-  %{__make} test
-  %{__make} pytest
+  %cmake_build --target test
+  %cmake_build --target pytest
 popd
 
 %if %{undefined ldconfig_scriptlets}
@@ -162,15 +159,24 @@ popd
 %{_libdir}/pkgconfig/%{name}.pc
 
 %files doc
-%doc build-doc/docs/libcomps-doc/html
+%doc build-doc/NiceSOFT-linux-build/docs/libcomps-doc/html
 
 %files -n python-%{name}-doc
-%doc build-doc/src/python/docs/html
+%doc build-doc/NiceSOFT-linux-build/src/python/docs/html
 
 %files -n python3-%{name}
 %{python3_sitearch}/%{name}/
 %{python3_sitearch}/%{name}-%{version}-py%{python3_version}.egg-info
 
 %changelog
+* Sat May 09 2026 NiceOS Team <support@niceos.ru> - 0.1.24-1
+- EN: - Update libcomps from 0.1.23 to 0.1.24.
+- Upstream release appears maintenance-oriented: memory-leak fix, Python binding cleanup, CMake 3.27 compatibility, test maintenance, and a data-correctness fix for COMPS_ElemInfo attributes.
+- No explicit upstream ABI/API break was identified, but manual review is recommended because release notes are minimal and one fix changes a runtime data invariant.
+- RU: - Обновить libcomps с версии 0.1.23 до 0.1.24.
+- Upstream-релиз выглядит как maintenance-обновление: исправление утечки памяти, cleanup в Python bindings, совместимость с CMake 3.27, обновление тестов и исправление инварианта данных для COMPS_ElemInfo attributes.
+- Явных ABI/API-breaking изменений не выявлено, но рекомендуется manual review, так как release notes минимальны и один из фиксов меняет runtime-инвариант данных.
+
+
 * Fri Jan 09 2026 NiceOS Team <niceos@ncsgp.ru> - 0.1.23-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)

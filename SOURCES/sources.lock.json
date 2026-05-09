@@ -23,7 +23,7 @@
     "dir": "libcomps",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "0.1.23-1",
+    "evr": "0.1.24-1",
     "name": "libcomps",
     "release": "1",
     "version": "0.1.23"
